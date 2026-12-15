@@ -88,7 +88,7 @@ Scheduled orders and subscription meal plans
 
 👨‍💻 Developer
 
-Devraj Vashi BCA (NCF-NEP), Narmada College of Science & Commerce, Bharuch — Veer Narmad South Gujarat University, Surat Guided by: Mrs. Isha A. Shah
+Divyang Dudhat BCA (NCF-NEP), Narmada College of Science & Commerce, Bharuch — Veer Narmad South Gujarat University, Surat Guided by: Mrs. Isha A. Shah
 
 📄 License
 
